@@ -8,3 +8,5 @@ pydantic[email]
 pytest
 pytest-asyncio
 structlog
+celery
+redis
