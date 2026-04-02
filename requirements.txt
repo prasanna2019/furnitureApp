@@ -1,0 +1,10 @@
+fastapi
+sqlalchemy
+bcrypt
+uvicorn
+python-dotenv
+aiosqlite
+pydantic[email]
+pytest
+pytest-asyncio
+structlog
